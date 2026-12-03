@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "AI-Powered Career Operating System connecting career discovery, roadmaps, upskilling, project showcases, opportunities, professional identity, job readiness, and an integrated AI Career Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
